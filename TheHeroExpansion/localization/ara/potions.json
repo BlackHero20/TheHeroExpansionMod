@@ -1,0 +1,9 @@
+﻿{
+  "THEHEROEXPANSION-VIGOR_POTION.description": "اكسب [blue]{VigorPower:diff()}[/blue] [gold]حيوية[/gold]",
+  "THEHEROEXPANSION-VIGOR_POTION.title": "جرعة الحيوية",
+  "THEHEROEXPANSION-TIME_IN_A_BOTTLE.description": "اكسب [blue]{MomentumPower:diff()}[/blue] [gold]زخمًا[/gold]",
+  "THEHEROEXPANSION-TIME_IN_A_BOTTLE.title": "الوقت في زجاجة",
+  "THEHEROEXPANSION-BLEEDING_FUEL.description": "اختر بطاقة في [gold]كومة الاستهلاك[/gold] وأضفها إلى [gold]يدك[/gold].",
+  "THEHEROEXPANSION-BLEEDING_FUEL.selectionScreenPrompt": "اختر بطاقة لتضعها في يدك.",
+  "THEHEROEXPANSION-BLEEDING_FUEL.title": "وقود نازف"
+}
